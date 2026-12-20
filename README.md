@@ -67,11 +67,6 @@ Choose a tool and click a cell. Normal terrain costs 1 to enter, expensive terra
 
 The map file contains a format identifier, version, dimensions, start and goal IDs, and one integer per cell. The route file contains total cost, steps and a list of column, row and entry cost values.
 
-## Screenshots
-
-![Isometric route](dashboard-preview.png)
-
-![Top-down route](dashboard-2d.png)
 
 ## Testing and performance
 
