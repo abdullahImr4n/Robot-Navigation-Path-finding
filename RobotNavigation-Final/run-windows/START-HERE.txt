@@ -1,0 +1,20 @@
+ROBOT NAVIGATION - WINDOWS QUICK START
+
+1. Extract the submission ZIP completely.
+2. Open this folder and double-click RobotNavigation3D.exe.
+3. Keep the three SFML DLL files beside the executable.
+
+If Windows reports a missing Microsoft runtime, install the Microsoft Visual C++
+2015-2022 Redistributable (x64) from Microsoft, then try again.
+
+DEMO
+Select Run route planner. Watch the search and robot movement.
+Switch between Isometric and 2D view using the buttons at the top.
+Use Wall, Terrain, Start or Goal to edit cells while the simulation is stopped.
+Run again after editing. Pause or resume using the planner button or Space.
+Reset restores the selected preset. Use the arrow buttons to change presets.
+
+Save map writes navigation_map.txt. Load map reads that file. Export route writes
+navigation_route.txt after a route is found. These files are written in the
+working directory and may overwrite existing files with the same names.
+Keep the folder writable. See ../README.md for source build instructions.
